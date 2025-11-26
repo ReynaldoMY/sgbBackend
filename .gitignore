@@ -1,0 +1,5 @@
+certs/*.json
+node_modules/
+*.pem
+*.key
+.env
